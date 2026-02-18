@@ -1,14 +1,27 @@
 ## Description du projet
 
-Le cours est centré sur la réalisation d'un projet de modélisation, centré sur la simulation des flux d'eau dans le système sol-plante, de l'organe au champ. 
+Modélisation structure-fonction des flux d’eau dans le système sol-plante : robustesse de l’organe à l’échelle du champ
 
-Il s'agit d'un **project individuel** au cours duquel les collaborations sont encouragées et récompensées. La réalisation du projet se fera tout au long du quadri. Le rapport final sera a rendre en S12. Il y aura un échange de restitution en S13. 
+### Contexte et objectifs :
+Ce projet vise à démontrer et analyser la robustesse des mécanismes de croissance, de développement et de fonctionnement des plantes, en réponse à des variations environnementales (stress hydrique, propriétés du sol, etc.). La robustesse est ici définie comme la capacité des plantes à maintenir leurs fonctions physiologiques (notamment les flux d’eau) malgré des perturbations, ainsi que la fiabilité des modèles à prédire ces dynamiques à différentes échelles.
 
-Le projet se focalise sur 
+L’objectif central est de simuler les flux d’eau dans le système sol-plante en utilisant des outils de modélisation structure-fonction, tout en évaluant :
 
-1. l'utilisation de modèles de plantes existants
-2. la connection et le partage de données entre ces différentes modèles
-3. le développement de nouveaux modules afin d'étendre les capacités des modèles utilisés
+La stabilité des processus physiologiques face à des scénarios contrastés (ex : sécheresse, excès d’eau).
+
+La sensibilité des modèles aux paramètres d’entrée et leur capacité à reproduire des comportements observés in situ ou en conditions contrôlées.
+L’adaptabilité des modèles existants pour intégrer de nouvelles données ou des modules complémentaires.
+
+Un bon point de départ pour votre réflexion est ce papier ci : 
+Julkowska, Magdalena, Guillaume Lobet, and Arjun Chandrasekhar. “Beyond Efficiency: The Multi-Scale Architecture of Robust Water Transport in Plants.” Quantitative Plant Biology, December 12, 2025, 1–34. https://doi.org/10.1017/qpb.2025.10035.
+
+
+### Approche méthodologique :
+Le projet repose sur trois axes majeurs :
+
+- L’utilisation de modèles de plantes existants : Sélection et analyse critique de modèles reconnus pour leur capacité à représenter les dynamiques hydriques dans le système sol-plante.
+- L’interconnexion et le partage de données entre modèles : Développement d’une approche intégrée pour relier différents modèles, afin de créer un cadre cohérent et fonctionnel.
+- Le développement de nouveaux modules : Extension des capacités des modèles existants pour répondre à des questions spécifiques, comme l’impact des variations environnementales sur les flux d’eau ou l’adaptation des plantes à des conditions de stress hydrique.
 
 ## Evaluation du projet
 
