@@ -27,7 +27,6 @@ Le projet repose sur trois axes majeurs :
 
 - **Deliverable final:** Document Rmarkdown ou Jupyter notebook qui tourne
 
-Le rapport doit être rendu ici : [https://classroom.github.com/a/7ksZ7Wpf](https://classroom.github.com/a/7ksZ7Wpf)
 
 **Deliverable final: Jupyter ou RMarkdown notebook qui tourne**
 
@@ -46,8 +45,7 @@ Le rapport doit être rendu ici : [https://classroom.github.com/a/7ksZ7Wpf](http
 10. Partage de code (/1)
 11. Co-authorship (/2)
 - Checkpoints conference (2/20) 
-12. Ticket d’entrée (/1)
-13. Questions (/1)
+12. Quiz (/2)
 
 
 ## Collaborations 
